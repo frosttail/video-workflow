@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="คู่มือสร้างวิดีโอนำเสนองาน ตั้งแต่เตรียมบทพูด ภาพ และเสียง ไปจนถึงประกอบฉากและตรวจคลิปก่อนแชร์">
+  <title>คู่มือสร้างวิดีโอนำเสนองาน — จากบทพูดสู่คลิป</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="guide.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">ข้ามไปยังเนื้อหา</a>
+<header class="masthead wrap">
+  <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">▶</span> คู่มือทำวิดีโอ</a>
+  <a class="top-link" href="#reuse">พรอมป์และคำสั่ง <span aria-hidden="true">↗</span></a>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">คู่มือสำหรับสร้างวิดีโอนำเสนองาน</p>
+        <h1 id="hero-title">จากบทพูด<br><span>สู่คลิปที่เล่าเรื่องได้</span></h1>
+        <p class="intro">ลองทำคลิปสั้นหนึ่งฉากจากตัวอย่างจริง เริ่มจากบทสนทนา 3 คิว จับคู่เสียงกับท่าทาง แล้วตรวจภาพและเสียงก่อนแชร์</p>
+        <div class="actions">
+          <a class="button" href="#tools">เริ่มทำตาม <span aria-hidden="true">↘</span></a>
+          <a class="secondary" href="#watch">ดูคลิปตัวอย่าง <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <div class="dialogue-line">“คลิปนี้สร้างด้วยอะไรเหรอ?”</div>
+        <img class="hero-nobi" src="media/nobi-ice/skeptical.webp" alt="Nobi-Ice ทำท่าสงสัย" width="512" height="512">
+        <img class="hero-dora" src="media/dora-ai/confident.webp" alt="Dora-AI ทำท่ามั่นใจ" width="512" height="512">
+        <figcaption><span>Nobi-Ice</span><span>Dora-AI</span></figcaption>
+      </figure>
+    </section>
+
+    <nav class="chapters" aria-label="สารบัญ">
+      <a href="#watch"><span>01</span> ดูตัวอย่าง</a>
+      <a href="#tools"><span>02</span> เครื่องมือ</a>
+      <a href="#prepare"><span>03</span> เตรียมคิว</a>
+      <a href="#produce"><span>04</span> ประกอบฉาก</a>
+      <a href="#qa"><span>05</span> ตรวจงาน</a>
+      <a href="#reuse"><span>06</span> เอาไปใช้</a>
+    </nav>
+
+    <section id="watch" class="chapter">
+      <header class="chapter-heading">
+        <p class="eyebrow">01 / ดูตัวอย่าง</p>
+        <h2>ดูปลายทางก่อนลงมือ</h2>
+        <p>เปิดฉากหลังเครดิตแล้วสังเกต 3 จังหวะที่เราจะทำตาม ตั้งแต่คำถาม คำเฉลย ไปจนถึงเสียงตกใจ</p>
+      </header>
+      <div class="video-grid">
+        <figure class="player feature-player">
+          <video id="post-credit" controls playsinline preload="none" aria-label="คลิปฉากหลังเครดิต" poster="media/post-credit.jpg" src="media/post-credit.mp4" width="960" height="540"></video>
+          <figcaption><div><strong>ฉากหลังเครดิต</strong><p>หยุดสั้น ๆ หลังคำเฉลย แล้วค่อยปล่อยเสียงตกใจ</p></div><a href="media/post-credit.mp4" download aria-label="ดาวน์โหลด MP4 ฉากหลังเครดิต">MP4 <span aria-hidden="true">↓</span></a></figcaption>
+        </figure>
+        <figure class="player" id="opening-sample">
+          <video controls playsinline preload="none" aria-label="คลิปฉากเปิด" poster="media/opening.jpg" src="media/opening.mp4" width="960" height="540"></video>
+          <figcaption><div><strong>ฉากเปิด</strong><p>ฟังเสียงพิมพ์ 3 วินาทีก่อนตัวละครเริ่มพูด</p></div><a href="media/opening.mp4" download aria-label="ดาวน์โหลด MP4 ฉากเปิด">MP4 <span aria-hidden="true">↓</span></a></figcaption>
+        </figure>
+      </div>
+      <p class="caption">ฉากหลังเครดิตคือ <code>s09</code> ในโปรเจกต์ตัวอย่าง เราจะใช้ฉากนี้เป็นแบบฝึกหัดตลอดคู่มือ</p>
+      <details id="workflow">
+        <summary>ใครทำอะไรในงานตัวอย่าง</summary>
+        <p>คนกำกับเลือกโจทย์ วางบท และอนุมัติพรีวิว ChatGPT ช่วยเกลาบทและร่างพรอมป์ ส่วน Codex จัดคิว วาดเฟรมด้วย Python มิกซ์เสียง และตรวจไฟล์ด้วย FFmpeg กับ FFprobe</p>
+      </details>
+    </section>
+
+    <section id="tools" class="chapter">
+      <header class="chapter-heading">
+        <p class="eyebrow">02 / เครื่องมือและสื่อ</p>
+        <h2>เตรียมของสำหรับฉากแรก</h2>
+        <p>เริ่มจากบทสั้น ๆ ภาพตัวละคร และเสียงพากย์ เติมเพลงพื้นหลังกับเอฟเฟกต์เฉพาะจังหวะที่ช่วยเล่าเรื่อง</p>
+      </header>
+      <div class="resource-grid">
+        <article class="resource-card">
+          <p class="eyebrow">เสียงพากย์</p>
+          <h3>Google AI Studio</h3>
+          <p>เปิด Generate Speech เลือกเสียงประจำตัวละคร ใส่บททีละคิวพร้อมกำกับอารมณ์ เช่น “ถามแบบสงสัย” ฟังคำอ่านก่อนบันทึกเป็น WAV แล้วตั้งชื่อเรียงตามคิว</p>
+          <p class="resource-links"><a href="https://aistudio.google.com/generate-speech">เปิด Generate Speech ↗</a></p>
+        </article>
+        <article class="resource-card">
+          <p class="eyebrow">เพลงพื้นหลังและเอฟเฟกต์</p>
+          <h3>Mixkit และ Pixabay</h3>
+          <p>ลองหาเพลงด้วยคำว่า <code>lo-fi</code> หรือ <code>ambient</code> และหาเอฟเฟกต์ด้วยคำที่ตรงกับเหตุการณ์ เช่น <code>keyboard typing</code> หรือ <code>pop</code></p>
+          <p class="resource-links"><a href="https://mixkit.co/free-stock-music/chillout/">เพลงบน Mixkit ↗</a><a href="https://pixabay.com/sound-effects/">เอฟเฟกต์บน Pixabay ↗</a></p>
+        </article>
+        <article class="resource-card">
+          <p class="eyebrow">บทและการประกอบฉาก</p>
+          <h3>ChatGPT, Codex และ FFmpeg</h3>
+          <p>ใช้ ChatGPT เกลาบทพูด แล้วส่งบท ภาพ และ WAV ให้ Codex จัดคิวและทำพรีวิวฉากเดียว ใช้ FFmpeg ส่งออก MP4 และใช้ FFprobe ตรวจข้อมูลไฟล์</p>
+          <p class="resource-links"><a href="#reuse">ดูพรอมป์และคำสั่ง ↓</a></p>
+        </article>
+      </div>
+      <p class="caption">ก่อนหยิบเพลงหรือเอฟเฟกต์มาใช้ ให้เช็กสิทธิ์ของไฟล์ที่จะเลือกและเก็บชื่อผู้สร้างกับลิงก์ต้นทางไว้ <a href="https://mixkit.co/license/">เงื่อนไข Mixkit</a> · <a href="https://pixabay.com/service/license-summary/">เงื่อนไข Pixabay</a></p>
+
+      <div class="asset-samples">
+        <h3>ตัวอย่างสื่อที่ใช้จริง</h3>
+        <div class="asset-grid">
+          <article class="resource-card">
+            <h4>ภาพตัวละคร</h4>
+            <div class="asset-poses">
+              <figure><img src="media/nobi-ice/skeptical.webp" alt="" width="512" height="512" loading="lazy"><figcaption>ท่าสงสัย</figcaption></figure>
+              <figure><img src="media/nobi-ice/surprised.webp" alt="" width="512" height="512" loading="lazy"><figcaption>ท่าตกใจ</figcaption></figure>
+            </div>
+            <p>เตรียม PNG พื้นหลังโปร่งใสหนึ่งไฟล์ต่อท่า แล้วสลับภาพตามอารมณ์ของคิว</p>
+          </article>
+          <article class="resource-card">
+            <h4>เสียงพากย์ WAV</h4>
+            <p>คิว 26 ใช้ <code>26-nobi-ice.wav</code> เป็นเสียงคำถาม เวลาของไฟล์นี้เป็นตัวตั้งสำหรับวางคำตอบ</p>
+            <audio controls preload="none" aria-label="ฟังตัวอย่างไฟล์เสียงพากย์คิว 26" src="media/26-nobi-ice.wav"></audio>
+            <p class="resource-links"><a href="#prepare">ดูบทพูดและไฟล์ครบ 3 คิว ↓</a></p>
+          </article>
+          <article class="resource-card">
+            <h4>เพลงพื้นหลัง</h4>
+            <p><strong>Lo-Fi 01</strong> โดย Lily J ใช้ปูบรรยากาศในฉากอธิบาย ลดระดับลงเมื่อมีบทพูด</p>
+            <p class="resource-links"><a href="https://mixkit.co/free-stock-music/chillout/#:~:text=Lo%2DFi%2001">ฟัง Lo-Fi 01 บน Mixkit ↗</a></p>
+          </article>
+          <article class="resource-card">
+            <h4>เอฟเฟกต์เสียง</h4>
+            <p><strong>Keyboard Typing Sound Effect</strong> โดย DRAGON-STUDIO ใช้ 3 วินาทีแรกของฉากเปิดเพื่อพาคนดูเข้าสู่บรรยากาศการทำงาน</p>
+            <p class="resource-links"><a href="#opening-sample">ฟังในฉากเปิด ↑</a><a href="https://pixabay.com/sound-effects/film-special-effects-keyboard-typing-sound-effect-335503/">ดูไฟล์บน Pixabay ↗</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="prepare" class="chapter">
+      <header class="chapter-heading">
+        <p class="eyebrow">03 / เตรียมคิว</p>
+        <h2>หนึ่งประโยค หนึ่งคิว</h2>
+        <p>เขียนให้คนหนึ่งถามและอีกคนตอบก่อน จากนั้นกำกับผู้พูดกับอารมณ์ แล้วบันทึกเสียงแยกไฟล์ตามคิว ด้านล่างคือบทและ WAV จริงจากฉากหลังเครดิต</p>
+      </header>
+      <ol class="cue-list" start="26">
+        <li class="cue"><div class="cue-id" aria-hidden="true">26</div><div><h3>Nobi-Ice <span>ถาม · สงสัย</span></h3><p>“ว่าแต่... คลิปนี้สร้างด้วยอะไรเหรอ โดราเอไอ?”</p></div><div class="cue-audio"><audio controls preload="none" aria-label="ฟังคิว 26 Nobi-Ice" src="media/26-nobi-ice.wav"></audio><a href="media/26-nobi-ice.wav" download>26-nobi-ice.wav <span aria-hidden="true">↓</span></a></div></li>
+        <li class="cue"><div class="cue-id" aria-hidden="true">27</div><div><h3>Dora-AI <span>เฉลย · มั่นใจ</span></h3><p>“ก็สร้างด้วยเอไอทั้งหมดเลยน่ะสิ! ทั้งภาพ เสียงพากย์ แล้วก็การตัดต่อ ฮ่า ๆ ๆ!”</p></div><div class="cue-audio"><audio controls preload="none" aria-label="ฟังคิว 27 Dora-AI" src="media/27-dora-ai.wav"></audio><a href="media/27-dora-ai.wav" download>27-dora-ai.wav <span aria-hidden="true">↓</span></a></div></li>
+        <li class="cue"><div class="cue-id" aria-hidden="true">28</div><div><h3>Nobi-Ice <span>รับมุก · ตกใจ</span></h3><p>“เอ๋!?”</p></div><div class="cue-audio"><audio controls preload="none" aria-label="ฟังคิว 28 Nobi-Ice" src="media/28-nobi-ice.wav"></audio><a href="media/28-nobi-ice.wav" download>28-nobi-ice.wav <span aria-hidden="true">↓</span></a></div></li>
+      </ol>
+
+      <div class="exercise pose-exercise">
+        <div>
+          <h3>ลองจับคู่ท่ากับเสียง</h3>
+          <p>ฟังคิว 28 แล้วเปลี่ยนท่า Nobi-Ice จาก “สงสัย” เป็น “ตกใจ” ลองสังเกตว่าท่าเดียวช่วยให้คนดูอ่านอารมณ์ได้อย่างไร</p>
+          <p>ถ้าทำตัวละครของทีม ให้เตรียมภาพ PNG พื้นหลังโปร่งใสอย่างน้อยท่าพูดกับท่าฟัง จัดให้ขอบล่างของตัวละครอยู่แนวเดียวกันทุกท่า</p>
+        </div>
+        <div class="pose-grid">
+          <article class="pose-card">
+            <h4>Nobi-Ice</h4>
+            <img id="nobi-pose" src="media/nobi-ice/skeptical.webp" alt="Nobi-Ice ท่าสงสัย" width="512" height="512" loading="lazy">
+            <label><span class="sr-only">ท่าของ Nobi-Ice</span>
+              <select data-character="nobi-ice" data-image="nobi-pose"><option value="skeptical">สงสัย</option><option value="surprised">ตกใจ</option><option value="neutral">ปกติ</option><option value="sleepy">ง่วง</option><option value="excited">ตื่นเต้น</option><option value="pouting">งอน</option></select>
+            </label>
+          </article>
+          <article class="pose-card">
+            <h4>Dora-AI</h4>
+            <img id="dora-pose" src="media/dora-ai/confident.webp" alt="Dora-AI ท่ามั่นใจ" width="512" height="512" loading="lazy">
+            <label><span class="sr-only">ท่าของ Dora-AI</span>
+              <select data-character="dora-ai" data-image="dora-pose"><option value="confident">มั่นใจ</option><option value="friendly">เป็นมิตร</option><option value="presenting">นำเสนอ</option><option value="explaining">อธิบาย</option><option value="happy">ดีใจ</option><option value="serious">จริงจัง</option></select>
+            </label>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="produce" class="chapter">
+      <header class="chapter-heading">
+        <p class="eyebrow">04 / ประกอบฉาก</p>
+        <h2>ใช้เสียงกำหนดจังหวะภาพ</h2>
+        <p>เอา WAV ที่เตรียมไว้มาวัดความยาว กำหนดเวลาเริ่ม แล้วผูกท่าทางกับคำบรรยายจากคิวเดียวกันใน <code>project.json</code></p>
+      </header>
+      <div class="exercise">
+        <h3>วางคิวแรก แล้วเผื่อช่วงให้คำตอบ</h3>
+        <p>ฉากจริงรอ <strong>0.60 วินาที</strong> ก่อนเปิดเสียงคิว 26 เสียงยาว <strong>4.47 วินาที</strong> จึงจบที่ <strong>5.07</strong> ให้ Dora-AI เริ่มที่ <strong>5.50</strong> ได้ช่วงพัก <strong>0.43 วินาที</strong> ลองกดดูจังหวะจริงในคลิป</p>
+        <ol class="timeline" start="26">
+          <li><button type="button" data-seek="0.6"><span>0.60 วิ.</span><strong>Nobi-Ice ถาม</strong><span class="seek-label">ดูจังหวะนี้ ↑</span></button></li>
+          <li><button type="button" data-seek="5.5"><span>5.50 วิ.</span><strong>Dora-AI เฉลย</strong><span class="seek-label">ดูจังหวะนี้ ↑</span></button></li>
+          <li><button type="button" data-seek="11.933333"><span>11.93 วิ.</span><strong>Nobi-Ice ตกใจ</strong><span class="seek-label">ดูจังหวะนี้ ↑</span></button></li>
+        </ol>
+        <details>
+          <summary>ดูคิว 26 ใน project.json</summary>
+          <div class="code"><pre><code>{
+  "audio": "26-nobi-ice.wav",
+  "expression": "skeptical",
+  "text": "ว่าแต่... คลิปนี้สร้างด้วยอะไรเหรอ โดราเอไอ?",
+  "speaker": "nobi-ice",
+  "start": 0.6,
+  "duration": 4.47,
+  "end": 5.07
+}</code></pre><button type="button" class="copy">คัดลอก</button></div>
+        </details>
+      </div>
+      <div class="process-grid">
+        <article><h3>ภาพและคำบรรยาย</h3><p>ให้ผู้พูดขยับขึ้นลงตามความดังของ WAV ตัวเอง ส่วนผู้ฟังขยับเบา ๆ ลองเรนเดอร์ช่วงที่ตัวละครเด้งสูงสุดแล้วดูว่ายังเหลือช่องให้คำบรรยายและภาพบนจอหรือไม่</p></article>
+        <article><h3>เพลงและเอฟเฟกต์</h3><p>ลดเพลงใต้บทพูด ลองฟังฉากหลังเครดิตตั้งแต่คิว 27 ถึง 28 แล้วสังเกตว่าช่วงที่เพลงหยุดก่อนเสียง “เอ๋!?” ช่วยส่งจังหวะมุกอย่างไร</p></article>
+      </div>
+      <details>
+        <summary>ดูเฟรมเปรียบเทียบ Theme Preview สองรุ่น</summary>
+        <div class="compare">
+          <figure><img loading="lazy" src="media/theme-v2.webp" alt="Theme Preview v2 ตัวละครกว้างและชิดขอบจอ"><figcaption>v2 · ตัวละครกว้างและชิดขอบ</figcaption></figure>
+          <figure><img loading="lazy" src="media/theme-v3.webp" alt="Theme Preview v3 ตัวละครกลับมามีสัดส่วนปกติและมีพื้นที่ขอบ"><figcaption>v3 · ล็อกสัดส่วนและเผื่อพื้นที่ตอนเด้ง</figcaption></figure>
+        </div>
+      </details>
+    </section>
+
+    <section id="qa" class="chapter">
+      <header class="chapter-heading">
+        <p class="eyebrow">05 / ตรวจงาน</p>
+        <h2>ดูสามจังหวะก่อนแชร์</h2>
+        <p>เปิดฉากทดลองแล้วเทียบสิ่งที่เห็นและได้ยินกับคิว ถ้าพลาดจุดไหนให้แก้และเรนเดอร์เฉพาะฉากนั้นก่อนประกอบไฟล์รวม</p>
+      </header>
+      <ul class="checks">
+        <li><label><input type="checkbox"><span><strong>ตอนพูด</strong> คำแรก ท่าทางผู้พูด และคำบรรยายเริ่มพร้อมกันโดยตัวละครไม่บังข้อความ</span></label></li>
+        <li><label><input type="checkbox"><span><strong>ตอนเว้นจังหวะ</strong> ผู้ฟังขยับเบา ๆ และได้ยินเสียงพูดชัดเมื่อเพลงกลับมา</span></label></li>
+        <li><label><input type="checkbox"><span><strong>ตอนตัด</strong> คำสุดท้ายได้ยินครบก่อนขึ้นฉากใหม่ ภาพและเสียงเล่นได้จนจบ</span></label></li>
+      </ul>
+      <p class="caption">ใช้ FFprobe ตรวจเวลา เฟรมเรต และสตรีมเสียง จากนั้นใช้ FFmpeg ทดสอบถอดรหัสทั้งไฟล์ แล้วเปิดดูเฟรมตัวอย่างเพื่อเช็กว่าข้อความอ่านออกและภาพไม่ทับกัน</p>
+    </section>
+
+    <section id="reuse" class="chapter">
+      <header class="chapter-heading">
+        <p class="eyebrow">06 / เอาไปใช้</p>
+        <h2>ลองกับหัวข้อของทีม</h2>
+        <p>เลือกคำถามที่ทีมถามบ่อยหนึ่งข้อ ให้คนแรกถาม คนที่สองตอบพร้อมหลักฐานหนึ่งชิ้น แล้วจบด้วยประโยคสั้น ๆ ลองร่างคลิป 15–20 วินาทีก่อนขยายเรื่อง</p>
+      </header>
+      <div class="exercise">
+        <h3>ตัวอย่างสมมติ · จะส่งการ์ดให้ทีมรีวิวอย่างไร</h3>
+        <ol class="sample-lines">
+          <li><strong>ถาม</strong> “การ์ดนี้พร้อมให้ทีมรีวิวหรือยัง?”</li>
+          <li><strong>ตอบ</strong> “เปิดพรีวิวบนจอมือถือก่อน ดูว่าหัวข้อยาวแล้วซ้อนปุ่มไหม”</li>
+          <li><strong>ลงมือ</strong> “โอเค เดี๋ยวส่งภาพหน้าจอมือถือพร้อมลิงก์พรีวิว”</li>
+        </ol>
+        <p>ตอนอัด ให้แยกเสียงสามบรรทัดเป็นสามไฟล์ แล้วใส่ภาพหน้าจอตอนพูดถึงพรีวิวมือถือ</p>
+      </div>
+      <details open>
+        <summary>พรอมป์สำหรับร่างบท 3 คิว</summary>
+        <div class="code"><pre><code>ช่วยร่างคลิปภาษาไทยความยาว 15–20 วินาที
+หัวข้อ: [เรื่องที่ทีมถามบ่อย]
+หลักฐานที่ใช้ได้: [ลิงก์หรือสรุปจากงานจริง]
+คิว 1 ให้คนแรกถาม คิว 2 ให้คนที่สองตอบพร้อมชี้หลักฐาน
+คิว 3 ให้คนแรกสรุปสิ่งที่จะทำต่อ
+ส่งเป็นตาราง ผู้พูด | บทพูด | ท่าทาง | ภาพประกอบ</code></pre><button type="button" class="copy">คัดลอก</button></div>
+      </details>
+      <details>
+        <summary>พรอมป์สำหรับเตรียมภาพตัวละคร</summary>
+        <div class="code"><pre><code>สร้างภาพตัวละครครึ่งตัวมองตรง พื้นหลังโปร่งใส
+ใช้ภาพต้นแบบเดียวกันทำท่าพูดและท่าฟัง แยกเป็น PNG สองไฟล์
+รักษาหน้าตา เสื้อผ้า สัดส่วน และแนวเอวให้ตรงกันทุกท่า</code></pre><button type="button" class="copy">คัดลอก</button></div>
+      </details>
+      <details>
+        <summary>พรอมป์สำหรับส่งฉากทดลองให้ Codex</summary>
+        <div class="code"><pre><code>ใช้บท 3 คิวและ WAV ที่แนบ ตั้งเวลาเริ่มจากความยาวเสียงจริง
+ผูกเสียง ผู้พูด ท่าทาง และคำบรรยายเข้ากับคิวเดียวกัน
+เรนเดอร์พรีวิวฉากเดียวแล้วส่งคลิปพร้อมเฟรมตอนพูดและตอนตัด
+ตรวจไฟล์ด้วย FFprobe และหยุดให้ฉันอนุมัติก่อนทำฉากอื่น</code></pre><button type="button" class="copy">คัดลอก</button></div>
+      </details>
+      <details>
+        <summary>คำสั่งทดสอบฉาก 09 ในโปรเจกต์ตัวอย่าง</summary>
+        <p>รันจากรากโปรเจกต์ตัวอย่างด้วย Python ตาม <code>SETUP.md</code> คำสั่ง <code>scene</code> เขียนผลใน <code>output/production</code> ใช้สำเนาโปรเจกต์เมื่อต้องการเก็บพรีวิวเดิมไว้ ส่วนคำสั่ง <code>mix</code> และ <code>assemble</code> ใช้ตอนประกอบฉบับรวมเมื่อมีฉากครบแล้ว</p>
+        <div class="code"><pre><code>python -X utf8 -m pipeline.production validate
+python -X utf8 -m pipeline.production scene s09</code></pre><button type="button" class="copy">คัดลอก</button></div>
+      </details>
+      <p id="copy-status" class="sr-only" aria-live="polite"></p>
+    </section>
+  </div>
+</main>
+
+<footer id="sources">
+  <div class="wrap footer-content">
+    <div><strong>แหล่งอ้างอิงของตัวอย่าง</strong><p>พรีวิว Atlas Frontend Coder v2, <code>project.json</code>, <code>PRODUCTION_WORKFLOW.md</code> และ <code>assets/audio/audio-manifest.json</code></p></div>
+    <a href="#top">กลับด้านบน ↑</a>
+  </div>
+</footer>
+</body>
+</html>
